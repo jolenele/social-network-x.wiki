@@ -1,3 +1,3 @@
 
-*     Name your Application
-*     URL of deployed application (make a link)
+* Name your Application
+* URL of deployed application (make a link)
