@@ -1,1 +1,1 @@
-[Project-2 Proposal PDF Link](https://github.com/jolenele/social-network-x/blob/13d0e3c2323ff4c75c388cb946505919272bb6e4/public/Project%202%20Proposal.pdf)
+[Project-2 Proposal PDF Link](https://github.com/jolenele/social-network-x/blob/main/public/Project%202%20Proposal.pdf)
