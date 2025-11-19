@@ -10,7 +10,7 @@
 
 Below is a list of the major files and folders in our repository, with a description of their purpose:
 
-| File | Function / Purpose |
+| Major Files and Folders | Function / Purpose |
 |------|------------------|
 | `app/page.tsx` | **Home Page** — Landing page of the app; introduces features and provides navigation. |
 | `app/gallery/page.tsx` | **Gallery Page** — Displays user photos imported from Google Photos. |
