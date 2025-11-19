@@ -1,4 +1,4 @@
-### Part 1: You should discuss the setup of the chosen "Googel Database" (firestore or datastore) and structure of stored data.
+### Part 1: You should discuss the setup of the chosen "Google Database" (firestore or datastore) and structure of stored data.
 
 * Our application uses **Google Firestore** as the database to store user data, photos, and AI processing results. Firestore is a NoSQL, document-oriented database, which allows us to structure our data in **collections** and **documents**.
 
