@@ -23,6 +23,9 @@ Below is a list of the major files and folders in our repository, with a descrip
 | `app/components/GooglePhotosPickerNew.tsx` | Updated version of Google Photos picker. |
 | `app/components/ImageComp.tsx` | Displays individual images in gallery or editor. |
 | `app/components/VisionResults.tsx` | Displays results from Google Vision API processing for user images. |
+| `server/middleware/auth.ts` | Middleware to check authentication for API routes; ensures only authorized users can access certain endpoints. |
+| `server/routes/transformations.ts` | Routes to handle image transformations or processing logic, e.g., passing images to Vision/Gemini APIs before storing results. |
+| `server/index.ts` | Main entry point for the Express server; sets up middleware, routes, and starts the server. |
 
 
 
