@@ -20,4 +20,14 @@
 ---
 ### Part 2: show how data is added, updated and removed while using your app. Specify Querries done from the app.
 
-
+- **Queries done from the app**
+  - **Add a New Transformation (Create)**
+    ```ts
+    const docRef = await db.collection('transformations').add({
+      ...transformation,
+      createdAt: now,
+      updatedAt: now,
+    });
+    ```
+    - Adds a new document to the `transformations` collection in Firestore.
+    - Stores the transformation data along with `createdAt` and `updatedAt` timestamps.
