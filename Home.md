@@ -1,5 +1,3 @@
-Welcome to the CS651-Project1-Part3-G7VisionAI wiki!
-
 # Group 7
 * Vanessa Rodriguez
 * Rohan Kumar
