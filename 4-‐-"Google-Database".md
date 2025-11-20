@@ -60,7 +60,8 @@
     ```ts
     await db.collection('transformations').doc(id).delete();
     ```
-    - Deletes a specific transformation document after verifying ownership.
+    - Deletes a specific transformation from Firestore.
+    - Ownership is checked before deletion.
   - **Analytics / Summary Query**
     ```ts
     const snapshot = await db
@@ -68,4 +69,8 @@
       .where('userId', '==', user.userId)
       .get();
     ```
-    - Fetches all transformations for a user to compute stats like total transformations, most used hairstyle, and most used hair color.
+    - Retrieves all transformations for the authenticated user.
+    - Used to calculate:
+       - Total transformations
+       - Most used hairstyle
+       - Most used hair color
