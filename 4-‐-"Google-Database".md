@@ -20,57 +20,66 @@
 ---
 ### Part 2: show how data is added, updated and removed while using your app. Specify Querries done from the app.
 
-- **Queries done from the app**
-  - **Add a New Transformation (Create)**
-    ```ts
-    const docRef = await db.collection('transformations').add({
-      ...transformation,
-      createdAt: now,
-      updatedAt: now,
-    });
-    ```
-    - Adds a new document to the `transformations` collection in Firestore.
-    - Stores the transformation data along with `createdAt` and `updatedAt` timestamps.
-  - **Retrieve all transformations for a user (Read)**
-    ```ts
-    let query = db
-      .collection('transformations')
-      .where('userId', '==', user.userId)
-      .orderBy('createdAt', 'desc')
-      .limit(limit);
+#### How data is added
+> screenshot tbd
 
-    // Handle pagination with cursor (Firestore doesn't support offset)
-    if (lastDocId) {
-      const lastDoc = await db.collection('transformations').doc(lastDocId).get();
-      if (lastDoc.exists) {
-        query = query.startAfter(lastDoc);
-      }
+#### How data is updated
+> screenshot tbd
+
+#### How data is removed
+> screenshot tbd
+
+#### Queries done from the app
+- **Add a New Transformation (Create)**
+  ```ts
+  const docRef = await db.collection('transformations').add({
+    ...transformation,
+    createdAt: now,
+    updatedAt: now,
+  });
+  ```
+  - Adds a new document to the `transformations` collection in Firestore.
+  - Stores the transformation data along with `createdAt` and `updatedAt` timestamps.
+- **Retrieve all transformations for a user (Read)**
+  ```ts
+  let query = db
+    .collection('transformations')
+    .where('userId', '==', user.userId)
+    .orderBy('createdAt', 'desc')
+    .limit(limit);
+
+  // Handle pagination with cursor (Firestore doesn't support offset)
+  if (lastDocId) {
+    const lastDoc = await db.collection('transformations').doc(lastDocId).get();
+    if (lastDoc.exists) {
+      query = query.startAfter(lastDoc);
     }
+  }
 
-    const snapshot = await query.get();
-    ```
-    - Gets all transformations for the authenticated user.
-    - Supports ordering and pagination with `.startAfter(lastDoc)`.
-  - **Retrieve a specific transformation by ID (Read)**
-    ```ts
-    const doc = await db.collection('transformations').doc(id).get();
-    ```
-    - Fetches a single document using its document ID.
-  - **Delete a transformation (Delete)**
-    ```ts
-    await db.collection('transformations').doc(id).delete();
-    ```
-    - Deletes a specific transformation from Firestore.
-    - Ownership is checked before deletion.
-  - **Analytics / Summary Query**
-    ```ts
-    const snapshot = await db
-      .collection('transformations')
-      .where('userId', '==', user.userId)
-      .get();
-    ```
-    - Retrieves all transformations for the authenticated user.
-    - Used to calculate:
-       - Total transformations
-       - Most used hairstyle
-       - Most used hair color
+  const snapshot = await query.get();
+  ```
+  - Gets all transformations for the authenticated user.
+  - Supports ordering and pagination with `.startAfter(lastDoc)`.
+- **Retrieve a specific transformation by ID (Read)**
+  ```ts
+  const doc = await db.collection('transformations').doc(id).get();
+  ```
+  - Fetches a single document using its document ID.
+- **Delete a transformation (Delete)**
+  ```ts
+  await db.collection('transformations').doc(id).delete();
+  ```
+  - Deletes a specific transformation from Firestore.
+  - Ownership is checked before deletion.
+- **Analytics / Summary Query**
+  ```ts
+  const snapshot = await db
+    .collection('transformations')
+    .where('userId', '==', user.userId)
+    .get();
+  ```
+  - Retrieves all transformations for the authenticated user.
+  - Used to calculate:
+     - Total transformations
+     - Most used hairstyle
+     - Most used hair color
