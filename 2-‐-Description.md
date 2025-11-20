@@ -4,6 +4,16 @@
 
 ---
 ### 5 screenshots taken over time showing the changes in your Issue board as work was done on the project.
+
+> Screenshot 1
+
+> Screenshot 2
+
+> Screenshot 3
+
+> Screenshot 4
+
+> Screenshot 5
 ---
 ### List each major code file and describe its function.
 
