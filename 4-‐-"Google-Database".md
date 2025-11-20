@@ -51,3 +51,13 @@
     ```
     - Gets all transformations for the authenticated user.
     - Supports ordering and pagination with `.startAfter(lastDoc)`.
+  - **Retrieve a specific transformation by ID (Read)**
+    ```ts
+    const doc = await db.collection('transformations').doc(id).get();
+    ```
+    - Fetches a single document using its document ID.
+  - **Delete a transformation (Delete)**
+    ```ts
+    await db.collection('transformations').doc(id).delete();
+    ```
+    - Deletes a specific transformation document after verifying ownership.
