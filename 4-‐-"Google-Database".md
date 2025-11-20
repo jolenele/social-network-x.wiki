@@ -61,3 +61,11 @@
     await db.collection('transformations').doc(id).delete();
     ```
     - Deletes a specific transformation document after verifying ownership.
+  - **Analytics / Summary Query**
+    ```ts
+    const snapshot = await db
+      .collection('transformations')
+      .where('userId', '==', user.userId)
+      .get();
+    ```
+    - Fetches all transformations for a user to compute stats like total transformations, most used hairstyle, and most used hair color.
