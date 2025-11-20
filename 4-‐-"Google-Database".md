@@ -50,4 +50,4 @@
     const snapshot = await query.get();
     ```
     - Gets all transformations for the authenticated user.
-    - Supports ordering and pagination with .startAfter(lastDoc).
+    - Supports ordering and pagination with `.startAfter(lastDoc)`.
