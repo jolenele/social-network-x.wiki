@@ -31,3 +31,23 @@
     ```
     - Adds a new document to the `transformations` collection in Firestore.
     - Stores the transformation data along with `createdAt` and `updatedAt` timestamps.
+  - **Retrieve all transformations for a user (Read)**
+    ```ts
+    let query = db
+      .collection('transformations')
+      .where('userId', '==', user.userId)
+      .orderBy('createdAt', 'desc')
+      .limit(limit);
+
+    // Handle pagination with cursor (Firestore doesn't support offset)
+    if (lastDocId) {
+      const lastDoc = await db.collection('transformations').doc(lastDocId).get();
+      if (lastDoc.exists) {
+        query = query.startAfter(lastDoc);
+      }
+    }
+
+    const snapshot = await query.get();
+    ```
+    - Gets all transformations for the authenticated user.
+    - Supports ordering and pagination with .startAfter(lastDoc).
