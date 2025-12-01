@@ -2,14 +2,23 @@
 
 **User 1**
 
-> <img width="900" src="https://github.com/user-attachments/assets/4423f4a6-1735-4540-9858-09f9bddb1f5d" />
+> <img width="900" src="https://github.com/user-attachments/assets/ae7e00fb-0add-440b-8abd-ebb7c3775429" />
 
 **User 2**
 
-> <img width="900" src="https://github.com/user-attachments/assets/b9ab9404-49b5-4c98-9a3e-83ce32d437ca" />
+<img width="900" src="https://github.com/user-attachments/assets/5b981535-3833-4b9c-96c8-3df369ef79ad" />
+
+
 
 ---
 ### SHOW A SCREEN SHOT after adding a new image to the SocialNetwork X account and the resulting change in output when running the Application
+
+**User 1**
+
+> <img width="900" src="https://github.com/user-attachments/assets/0f9e7ac4-60c5-44d1-a28c-f3dadf0991ca" />
+
+**User 2**
+> <img width="900" src="https://github.com/user-attachments/assets/7e186fb6-5a96-4995-acdc-e906a8f99400" />
 
 ---
 ### Screenshots of the data stored in "Google Database"
