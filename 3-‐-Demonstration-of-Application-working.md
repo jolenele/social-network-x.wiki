@@ -8,8 +8,6 @@
 
 > <img width="900" src="https://github.com/user-attachments/assets/5b981535-3833-4b9c-96c8-3df369ef79ad" />
 
-
-
 ---
 ### SHOW A SCREEN SHOT after adding a new image to the SocialNetwork X account and the resulting change in output when running the Application
 
