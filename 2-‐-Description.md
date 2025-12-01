@@ -5,15 +5,26 @@
 ---
 ### 5 screenshots taken over time showing the changes in your Issue board as work was done on the project.
 
-> Screenshot 1
+> **Screenshot 1**
 
-> Screenshot 2
+> <img width="980" src="https://github.com/user-attachments/assets/2a044d57-af1b-46d4-973b-3e09d5ea1d57" />
 
-> Screenshot 3
+> **Screenshot 2**
 
-> Screenshot 4
+> <img width="980" src="https://github.com/user-attachments/assets/d9afa59a-6261-4fe7-be40-1b49c006c132" />
 
-> Screenshot 5
+> **Screenshot 3**
+
+> <img width="980" src="https://github.com/user-attachments/assets/4b4287ba-7839-4523-ae30-80a0a6b3c556" />
+
+> **Screenshot 4**
+
+> <img width="980" src="https://github.com/user-attachments/assets/404679cc-d682-41f4-909d-19ecd09f9a4c" />
+
+> **Screenshot 5**
+
+> <img width="980" src="https://github.com/user-attachments/assets/df3b43a5-1e06-46c0-aede-40a41c1b7c1e" />
+
 ---
 ### List each major code file and describe its function.
 
