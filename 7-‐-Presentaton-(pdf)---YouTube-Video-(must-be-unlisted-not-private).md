@@ -6,4 +6,4 @@
 ### Record your team giving the presentation and turn in BOTH the mp4 (Presentation.mp4) and YouTube URL to this video (upload as unlisted)
 
 * [Presentation.mp4](tbd)
-* [YouTube URL](tbd)
+* [YouTube URL](https://youtu.be/K3sNil9pR_4)
