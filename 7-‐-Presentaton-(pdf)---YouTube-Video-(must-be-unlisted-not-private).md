@@ -6,6 +6,5 @@
 ### Record your team giving the presentation and turn in BOTH the mp4 (Presentation.mp4) and YouTube URL to this video (upload as unlisted)
 
 * [Presentation.mp4](tbd)
-WATCH IT AT 1080P or HIGHER!!!
-* [YouTube URL](https://youtu.be/K3sNil9pR_4)
+* [YouTube URL](https://youtu.be/K3sNil9pR_4)<br>
 WATCH IT AT 1080P or HIGHER!!!
