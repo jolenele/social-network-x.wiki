@@ -1,6 +1,7 @@
 ### Part 1: You should discuss the setup of the chosen "Google Database" (firestore or datastore) and structure of stored data.
 
-* Our application uses **Google Firestore** as the database to store user data, photos, and AI processing results. Firestore is a NoSQL, document-oriented database, which allows us to structure our data in **collections** and **documents**.
+* Our application uses **Google Firestore** as the database to store user data, uploaded photos, and AI processing results. Firestore is a NoSQL, document-oriented database, which allows us to structure our data in **collections** and **documents**.
+* Firestore was selected because it supports real-time synchronization, integrates seamlessly with Firebase Authentication, and scales automatically. Its JSON-like document structure is well-suited for storing data returned from Google Vision and Gemini APIs.
 
 **Database Structure:**
 
@@ -20,14 +21,18 @@
 ---
 ### Part 2: show how data is added, updated and removed while using your app. Specify Querries done from the app.
 
-#### How data is added
-> screenshot tbd
+#### Screenshots
+> <img width="900" alt="image" src="https://github.com/user-attachments/assets/1999a99c-ccb7-4c98-bd55-bf4bc60c6d35" />
 
-#### How data is updated
-> screenshot tbd
+> <img width="900" alt="image" src="https://github.com/user-attachments/assets/3daa43d1-a149-427f-b4f2-c94d79f9333f" />
 
-#### How data is removed
-> screenshot tbd
+> <img width="900" alt="image" src="https://github.com/user-attachments/assets/2fba3ffc-0773-4fb9-86fe-c355a21cf89c" />
+
+> <img width="900" alt="image" src="https://github.com/user-attachments/assets/2b7d3b06-8f5a-4897-8715-74dda579d560" />
+
+> <img width="900" alt="image" src="https://github.com/user-attachments/assets/f552ebab-8b09-485e-9baa-9a3f06790bcd" />
+
+> <img width="900" alt="image" src="https://github.com/user-attachments/assets/9706ad83-9a8f-413d-b3eb-2a7dbfa37cd4" />
 
 #### Queries done from the app
 - **Add a New Transformation (Create)**
