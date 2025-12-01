@@ -40,7 +40,7 @@
 ---
 ### Screenshots showing how the application uses the Google Gemini API and what calls are made and example of returned results
 
-> <img width="900" src="https://github.com/user-attachments/assets/81f6cc70-758d-45dc-b948-612a8ab7435e" />
+> <img width="900" src="https://github.com/user-attachments/assets/61ebac51-4862-4ef1-b21f-273c16f3f5a0" />
 
 > <img width="900" src="https://github.com/user-attachments/assets/fb32f814-74e4-4806-96b7-9ff3912089f5" />
 
