@@ -16,6 +16,7 @@
 > <img width="900" src="https://github.com/user-attachments/assets/0f9e7ac4-60c5-44d1-a28c-f3dadf0991ca" />
 
 **User 2**
+
 > <img width="900" src="https://github.com/user-attachments/assets/7e186fb6-5a96-4995-acdc-e906a8f99400" />
 
 ---
@@ -31,5 +32,10 @@
 
 ---
 ### Screenshots showing how the application uses the Google Vision API and what calls are made and example of returned results
+
+> <img width="900" src="https://github.com/user-attachments/assets/698994b8-02bc-4a51-b073-54951988296b" />
+
+> <img width="900" src="https://github.com/user-attachments/assets/fd0914ab-46b8-41cd-b667-3813b5513652" />
+
 ---
 ### Screenshots showing how the application uses the Google Gemini API and what calls are made and example of returned results
