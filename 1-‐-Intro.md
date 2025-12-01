@@ -10,5 +10,5 @@
 ---
 ### URL of deployed application (make a link)
 
-* [Access NewMe Here](tbd)
+* [Access NewMe Here](https://newme-frontend-236230481433.us-west1.run.app/)
 
