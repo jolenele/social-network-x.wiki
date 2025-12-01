@@ -42,6 +42,5 @@
 
 > <img width="900" src="https://github.com/user-attachments/assets/fb32f814-74e4-4806-96b7-9ff3912089f5" />
 
-> <img width="900" src="https://github.com/user-attachments/assets/495ff8d9-e498-41a6-969a-d17613403a94" />
-
 > <img width="900" src="https://github.com/user-attachments/assets/81f6cc70-758d-45dc-b948-612a8ab7435e" />
+
