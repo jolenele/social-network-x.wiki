@@ -64,10 +64,14 @@ Below is a list of the major files and folders in our repository, with a descrip
 | `app/api/auth/me/route.ts` | Returns current authenticated user information. |
 | `app/api/auth/diagnostics/route.ts` | Provides diagnostic information for authentication system. |
 
-#### Google Photos Endpoints
+#### AI/Gemini Endpoints
 | Major Files and Folders | Function / Purpose |
 |------|------------------|
 | `app/api/gemini/generate/route.ts` | Handles Gemini API integration for content generation. |
+
+#### Google Photos Endpoints
+| Major Files and Folders | Function / Purpose |
+|------|------------------|
 | `app/api/photos/create-session/route.ts` | Creates a new Google Photos upload session. |
 | `app/api/photos/get-token/route.ts` | Retrieves authentication token for Google Photos API. |
 | `app/api/photos/list/route.ts` | Lists user's photos from Google Photos API. |
