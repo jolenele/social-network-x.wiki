@@ -55,3 +55,39 @@ Below is a list of the major files and folders in our repository, with a descrip
 | `server/middleware/auth.ts` | Middleware to check authentication for API routes; ensures only authorized users can access certain endpoints. |
 | `server/routes/transformations.ts` | Routes to handle image transformations or processing logic, e.g., passing images to Vision/Gemini APIs before storing results. |
 | `server/index.ts` | Main entry point for the Express server; sets up middleware, routes, and starts the server. |
+|------|------------------|
+#### Frontend api's / helper files
+| `app/api/auth/google/route.ts` | Handles Google OAuth authentication flow initiation. |
+| `app/api/auth/google/callback/route.ts` | Handles Google OAuth callback and token exchange. |
+| `app/api/auth/logout/route.ts` | Handles user logout functionality. |
+| `app/api/auth/me/route.ts` | Returns current authenticated user information. |
+| `app/api/auth/diagnostics/route.ts` | Provides diagnostic information for authentication system. |
+| `app/api/gemini/generate/route.ts` | Handles Gemini API integration for content generation. |
+| `app/api/photos/create-session/route.ts` | Creates a new Google Photos upload session. |
+| `app/api/photos/get-token/route.ts` | Retrieves authentication token for Google Photos API. |
+| `app/api/photos/list/route.ts` | Lists user's photos from Google Photos API. |
+| `app/api/photos/list-selected/route.ts` | Lists specifically selected photos from user's collection. |
+| `app/api/photos/poll-session/route.ts` | Polls upload session status for Google Photos. |
+| `app/api/photos/proxy-image/route.ts` | Proxies image requests through the API. |
+| `app/api/photos/vision/route.ts` | Handles Google Vision API integration for image analysis. |
+| `app/api/transformations/[id]/route.ts` | Handles individual transformation operations by ID. |
+| `app/api/transformations/list/route.ts` | Lists all available transformations for a user. |
+| `app/api/transformations/save/route.ts` | Saves new transformation configurations. |
+| `app/api/debug/network/route.ts` | Provides network debugging capabilities. |
+| `app/components/AuthAwareEditor.tsx` | Editor component that is aware of the authenticated user; manages editing and previews. |
+| `app/components/AuthAwareGallery.tsx` | Gallery component that shows only the photos of the authenticated user. |
+| `app/components/AuthButton.tsx` | Button component that handles authentication state (login/logout). |
+| `app/components/GooglePhotosPickerNew.tsx` | Updated version of Google Photos picker. |
+| `app/components/ImageComp.tsx` | Displays individual images in gallery or editor. |
+| `app/components/Navbar.tsx` | Navigation bar for the app. |
+| `app/components/VisionResults.tsx` | Displays results from Google Vision API processing for user images. |
+| `app/utils/download.ts` | Utility functions for downloading files. |
+| `app/utils/geminiPrompt.ts` | Utility functions for generating prompts for Gemini API. |
+| `app/utils/saveTransformation.ts` | Utility functions for saving transformation data. |
+| `app/utils/visionValidation.ts` | Utility functions for validating Vision API results. |
+| `app/editor/page.tsx` | Editor page component. |
+| `app/gallery/page.tsx` | Gallery page component. |
+| `app/try_it_now/page.tsx` | Try-it-now page component. |
+| `app/styles/globals.css` | Global CSS styles for the application. |
+| `app/layout.tsx` | Main layout component for the application. |
+| `app/page.tsx` | Home page component. |
