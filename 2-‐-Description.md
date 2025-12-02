@@ -71,19 +71,27 @@ Below is a list of the major files and folders in our repository, with a descrip
 | `app/api/photos/vision/route.ts` | Handles Google Vision API integration for image analysis. |
 
 #### Transformation Endpoints
+| Major Files and Folders | Function / Purpose |
+|------|------------------|
 | `app/api/transformations/[id]/route.ts` | Handles individual transformation operations by ID. |
 | `app/api/transformations/list/route.ts` | Lists all available transformations for a user. |
 | `app/api/transformations/save/route.ts` | Saves new transformation configurations. |
 
 #### Debug Endpoints
+| Major Files and Folders | Function / Purpose |
+|------|------------------|
 | `app/api/debug/network/route.ts` | Provides network debugging capabilities. |
 
 #### Utility Files
+| Major Files and Folders | Function / Purpose |
+|------|------------------|
 | `app/utils/download.ts` | Utility functions for downloading files. |
 | `app/utils/geminiPrompt.ts` | Utility functions for generating prompts for Gemini API. |
 | `app/utils/saveTransformation.ts` | Utility functions for saving transformation data. |
 | `app/utils/visionValidation.ts` | Utility functions for validating Vision API results. |
 
 #### Styling and Layout
+| Major Files and Folders | Function / Purpose |
+|------|------------------|
 | `app/styles/globals.css` | Global CSS styles for the application. |
 | `app/layout.tsx` | Main layout component for the application. |
