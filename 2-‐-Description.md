@@ -80,9 +80,6 @@ Below is a list of the major files and folders in our repository, with a descrip
 | `app/utils/geminiPrompt.ts` | Utility functions for generating prompts for Gemini API. |
 | `app/utils/saveTransformation.ts` | Utility functions for saving transformation data. |
 | `app/utils/visionValidation.ts` | Utility functions for validating Vision API results. |
-| `app/editor/page.tsx` | Editor page component. |
-| `app/gallery/page.tsx` | Gallery page component. |
-| `app/try_it_now/page.tsx` | Try-it-now page component. |
 | `app/styles/globals.css` | Global CSS styles for the application. |
 | `app/layout.tsx` | Main layout component for the application. |
 | `app/page.tsx` | Home page component. |
