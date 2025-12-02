@@ -69,13 +69,6 @@ Below is a list of the major files and folders in our repository, with a descrip
 | `app/api/transformations/list/route.ts` | Lists all available transformations for a user. |
 | `app/api/transformations/save/route.ts` | Saves new transformation configurations. |
 | `app/api/debug/network/route.ts` | Provides network debugging capabilities. |
-| `app/components/AuthAwareEditor.tsx` | Editor component that is aware of the authenticated user; manages editing and previews. |
-| `app/components/AuthAwareGallery.tsx` | Gallery component that shows only the photos of the authenticated user. |
-| `app/components/AuthButton.tsx` | Button component that handles authentication state (login/logout). |
-| `app/components/GooglePhotosPickerNew.tsx` | Updated version of Google Photos picker. |
-| `app/components/ImageComp.tsx` | Displays individual images in gallery or editor. |
-| `app/components/Navbar.tsx` | Navigation bar for the app. |
-| `app/components/VisionResults.tsx` | Displays results from Google Vision API processing for user images. |
 | `app/utils/download.ts` | Utility functions for downloading files. |
 | `app/utils/geminiPrompt.ts` | Utility functions for generating prompts for Gemini API. |
 | `app/utils/saveTransformation.ts` | Utility functions for saving transformation data. |
