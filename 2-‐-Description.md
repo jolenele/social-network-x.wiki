@@ -82,4 +82,3 @@ Below is a list of the major files and folders in our repository, with a descrip
 | `app/utils/visionValidation.ts` | Utility functions for validating Vision API results. |
 | `app/styles/globals.css` | Global CSS styles for the application. |
 | `app/layout.tsx` | Main layout component for the application. |
-| `app/page.tsx` | Home page component. |
