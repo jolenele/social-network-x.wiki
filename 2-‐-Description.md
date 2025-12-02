@@ -49,7 +49,7 @@ Below is a list of the major files and folders in our repository, with a descrip
 | `app/components/ImageComp.tsx` | Displays individual images in gallery or editor. |
 | `app/components/VisionResults.tsx` | Displays results from Google Vision API processing for user images. |
 
-#### All files with short descriptions
+#### Authentication Endpoints
 | Major Files and Folders | Function / Purpose |
 |------|------------------|
 | `app/api/auth/google/route.ts` | Handles Google OAuth authentication flow initiation. |
@@ -57,6 +57,10 @@ Below is a list of the major files and folders in our repository, with a descrip
 | `app/api/auth/logout/route.ts` | Handles user logout functionality. |
 | `app/api/auth/me/route.ts` | Returns current authenticated user information. |
 | `app/api/auth/diagnostics/route.ts` | Provides diagnostic information for authentication system. |
+
+#### Google Photos Endpoints
+| Major Files and Folders | Function / Purpose |
+|------|------------------|
 | `app/api/gemini/generate/route.ts` | Handles Gemini API integration for content generation. |
 | `app/api/photos/create-session/route.ts` | Creates a new Google Photos upload session. |
 | `app/api/photos/get-token/route.ts` | Retrieves authentication token for Google Photos API. |
@@ -65,13 +69,21 @@ Below is a list of the major files and folders in our repository, with a descrip
 | `app/api/photos/poll-session/route.ts` | Polls upload session status for Google Photos. |
 | `app/api/photos/proxy-image/route.ts` | Proxies image requests through the API. |
 | `app/api/photos/vision/route.ts` | Handles Google Vision API integration for image analysis. |
+
+#### Transformation Endpoints
 | `app/api/transformations/[id]/route.ts` | Handles individual transformation operations by ID. |
 | `app/api/transformations/list/route.ts` | Lists all available transformations for a user. |
 | `app/api/transformations/save/route.ts` | Saves new transformation configurations. |
+
+#### Debug Endpoints
 | `app/api/debug/network/route.ts` | Provides network debugging capabilities. |
+
+#### Utility Files
 | `app/utils/download.ts` | Utility functions for downloading files. |
 | `app/utils/geminiPrompt.ts` | Utility functions for generating prompts for Gemini API. |
 | `app/utils/saveTransformation.ts` | Utility functions for saving transformation data. |
 | `app/utils/visionValidation.ts` | Utility functions for validating Vision API results. |
+
+#### Styling and Layout
 | `app/styles/globals.css` | Global CSS styles for the application. |
 | `app/layout.tsx` | Main layout component for the application. |
