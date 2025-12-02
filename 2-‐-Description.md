@@ -49,7 +49,7 @@ Below is a list of the major files and folders in our repository, with a descrip
 | `app/components/ImageComp.tsx` | Displays individual images in gallery or editor. |
 | `app/components/VisionResults.tsx` | Displays results from Google Vision API processing for user images. |
 
-#### All the major files
+#### All files with short descriptions
 | Major Files and Folders | Function / Purpose |
 |------|------------------|
 | `app/api/auth/google/route.ts` | Handles Google OAuth authentication flow initiation. |
