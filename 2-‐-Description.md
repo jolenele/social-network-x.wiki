@@ -38,6 +38,12 @@ Below is a list of the major files and folders in our repository, with a descrip
 | `app/editor/page.tsx` | **Editor Page** — Allows users to preview hairstyles/colors on uploaded photos. |
 | `app/try_it_now/page.tsx` | **Try it Now Page** — Lets users log in and start using the app. |
 
+#### Styling and Layout
+| Major Files and Folders | Function / Purpose |
+|------|------------------|
+| `app/styles/globals.css` | Global CSS styles for the application. |
+| `app/layout.tsx` | Main layout component for the application. |
+
 #### Frontend Components / Google API
 | Major Files and Folders | Function / Purpose |
 |------|------------------|
@@ -89,9 +95,3 @@ Below is a list of the major files and folders in our repository, with a descrip
 | `app/utils/geminiPrompt.ts` | Utility functions for generating prompts for Gemini API. |
 | `app/utils/saveTransformation.ts` | Utility functions for saving transformation data. |
 | `app/utils/visionValidation.ts` | Utility functions for validating Vision API results. |
-
-#### Styling and Layout
-| Major Files and Folders | Function / Purpose |
-|------|------------------|
-| `app/styles/globals.css` | Global CSS styles for the application. |
-| `app/layout.tsx` | Main layout component for the application. |
